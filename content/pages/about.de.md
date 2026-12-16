@@ -35,7 +35,6 @@ Template: about
 - Minimalinvasive Gynäkologie (Laparoskopie und Hysteroskopie) im ambulanten OP-Zentrum
 - Urogynäkologie – Therapie von Inkontinenz, Korrektur funktioneller und anatomischer Störungen des Beckenbodens
 - Betreuung von Schwangerschaften, Geburtsvorbereitung und postpartale Nachsorge
-- Kinder- und Jugendgynäkologie
 - Ganzheitliche Behandlung von Endometriose mit individuell abgestimmter Therapie
 - Behandlung von Adnextumoren
 - Therapie von Myomen

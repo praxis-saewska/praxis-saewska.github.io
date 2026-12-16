@@ -35,7 +35,6 @@ Template: about
 - Minimally Invasive Gynecology (Laparoscopy and Hysteroscopy) in an ambulatory surgery setting
 - Urogynecology — treatment of incontinence, correction of pelvic floor functional and anatomical disorders
 - Pregnancy care, birth preparation and postpartum follow-up
-- Pediatric and Adolescent Gynecology
 - Comprehensive endometriosis management with individualized treatment planning
 - Management of adnexal masses
 - Treatment of uterine fibroids

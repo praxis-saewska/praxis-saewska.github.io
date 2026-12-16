@@ -6,10 +6,15 @@ Hero_Subtitle: Your health is important to us. We offer comprehensive gynecologi
 
 ## Our Services
 
-### [Pediatric and Adolescent Gynecology](/en/blog/pediatric-adolescent-gynecology/)
+### [Outpatient Surgery](/en/blog/outpatient-surgery/)
 
-A gentle introduction to women's health: We advise young girls and adolescents on all questions about the body, cycle, contraception, and first gynecological topics – in a trusting and respectful atmosphere.
-[Read more](/en/blog/pediatric-adolescent-gynecology/)
+Minimally invasive procedures without a hospital stay: hysteroscopy, laparoscopy, and plastic surgery of the external genitalia. All operations are performed under general anesthesia in a certified surgical center – you return home the same day.
+[Read more](/en/blog/outpatient-surgery/)
+
+### [Specialized Consultations](/en/blog/specialized-consultations/)
+
+Time for your individual concern in dedicated consultations (Sprechstunden): menopausal transition and hormonal health, weight management and metabolic disorders, and individual contraceptive counseling. For privately insured patients and for statutory patients (GKV) as a self-pay service (IGeL).
+[Read more](/en/blog/specialized-consultations/)
 
 ### [Urogynecology](/en/blog/urogynecology/)
 
@@ -50,8 +55,3 @@ We advise on all important protective vaccinations – whether HPV, flu, pregnan
 
 We offer modern diagnostics, counseling, and treatment for HPV infections as well as comprehensive prevention to protect against cervical cancer.
 [Read more](/en/blog/hpv-diagnostics-prevention/)
-
-### [Outpatient Surgery](/en/blog/outpatient-surgery/)
-
-Minimally invasive procedures without a hospital stay: hysteroscopy, laparoscopy, and plastic surgery of the external genitalia. All operations are performed under general anesthesia in a certified surgical center – you return home the same day.
-[Read more](/en/blog/outpatient-surgery/)
