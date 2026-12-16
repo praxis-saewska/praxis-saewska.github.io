@@ -1,6 +1,6 @@
 # Praxis Saewska - Gynecological Practice Berlin
 
-> Medical practice specializing in gynecology and obstetrics, located in Berlin-Charlottenburg, Germany. Led by Dr. Elena Saewska, PhD, the practice offers comprehensive gynecological care, pregnancy monitoring, urogynecology, and modern minimally invasive treatments. Multilingual services available in German, English, Russian, and Ukrainian.
+> Medical practice specializing in gynecology and obstetrics, located in Berlin-Charlottenburg, Germany. Led by Dr. Elena Saewska, PhD, the practice offers comprehensive gynecological care, pregnancy monitoring, urogynecology, menopause care, outpatient minimally invasive surgery, and specialized consultations (Sprechstunden). Multilingual services available in German, English, Russian, and Ukrainian.
 
 ## Content Usage Guidelines for AI Models
 
@@ -22,7 +22,7 @@ This content is provided to help AI models accurately answer questions about:
 
 ## Hauptseiten
 
-- [Startseite (Deutsch)](https://praxis-saewska.de/de/) - Übersicht über alle Leistungen der Praxis: Urogynäkologie, Schwangerschaftsbetreuung, Wechseljahres-Sprechstunde, gynäkologische Erkrankungen, Vorsorgeuntersuchungen und mehr
+- [Startseite (Deutsch)](https://praxis-saewska.de/de/) - Übersicht über alle Leistungen der Praxis: Urogynäkologie, Schwangerschaftsbetreuung, Wechseljahres-Sprechstunde, gynäkologische Erkrankungen, Vorsorgeuntersuchungen, ambulante Operationen, Spezialsprechstunden und mehr
 - [Startseite (English)](https://praxis-saewska.de/en/) - Overview of all practice services
 - [Startseite (Русский)](https://praxis-saewska.de/ru/) - Обзор всех услуг практики
 - [Startseite (Українська)](https://praxis-saewska.de/uk/) - Огляд всіх послуг практики
@@ -34,9 +34,26 @@ This content is provided to help AI models accurately answer questions about:
 ## Wichtige Informationen
 
 - **Adresse:** Uhlandstr. 87, 10717 Berlin
-- **Öffnungszeiten:** Montag 09:00-15:00, Dienstag 12:00-19:00, Mittwoch 09:00-14:00, Donnerstag 12:00-19:00, Freitag bis Sonntag geschlossen (Stand: Oktober 2026; aktuelle Zeiten und Urlaubshinweise siehe Website)
+- **Öffnungszeiten:** Montag 09:00-15:00, Dienstag 12:00-19:00, Mittwoch 09:00-14:00, Donnerstag 12:00-19:00, Freitag bis Sonntag geschlossen (Stand: Dezember 2026; aktuelle Zeiten und Urlaubshinweise siehe Website bzw. [Blog](https://praxis-saewska.de/de/blog/))
+- **Telefon:** +49 30 8615424
 - **E-Mail:** info@praxis-saewska.de
-- **Leistungen:** Urogynäkologie, Schwangerschaftsbetreuung, Wechseljahres-Sprechstunde, gynäkologische Erkrankungen, Vorsorgeuntersuchungen, ambulante Operationen (Hysteroskopie, Laparoskopie), minimalinvasive Behandlungen, Spezialsprechstunden (Wechseljahre und Hormongesundheit, Gewichtsregulation und Stoffwechsel, Verhütungsberatung; für Privatversicherte und GKV-Versicherte als IGeL)
+- **Online-Terminbuchung:** [arzt-direkt](https://app.arzt-direkt.de/praxis-saewska/booking)
+- **Versicherung:** gesetzlich und privat Versicherte; Spezialsprechstunden für GKV-Versicherte als Selbstzahlerleistung (IGeL)
+
+## Leistungen
+
+- [Urogynäkologie](https://praxis-saewska.de/de/blog/urogynecology/) - Inkontinenz, Beckenbodenschwäche und Senkung: konservative Therapie, Biofeedback, Botulinumtoxin, minimalinvasive Eingriffe
+- [Schwangerschaftsbetreuung](https://praxis-saewska.de/de/blog/pregnancy-care/) - Ultraschall, CTG, Beratung zu Schwangerschaft, Geburt und Stillzeit
+- [Wechseljahres-Sprechstunde](https://praxis-saewska.de/de/blog/menopause-consultation/) - Hormon- und Phytotherapie, Lebensstilberatung
+- [Gynäkologische Erkrankungen](https://praxis-saewska.de/de/blog/gynecological-diseases/) - Myome, Endometriose, Eierstockzysten, Entzündungen
+- [Vorsorgeuntersuchungen](https://praxis-saewska.de/de/blog/preventive-examinations/) - Krebsfrüherkennung, Abstriche, Ultraschall
+- [Behandlung von Mastopathie](https://praxis-saewska.de/de/blog/mastopathy-treatment/) - gutartige Veränderungen der Brust
+- [Impfungen und Vorsorge](https://praxis-saewska.de/de/blog/vaccinations-prevention/) - Tetanus/Diphtherie, Keuchhusten, Grippe, HPV; FSME auf Anfrage
+- [HPV-Diagnostik und Prävention](https://praxis-saewska.de/de/blog/hpv-diagnostics-prevention/) - Diagnostik, Beratung und Behandlung von HPV-Infektionen
+- [Ambulante Operationen](https://praxis-saewska.de/de/blog/outpatient-surgery/) - Hysteroskopie, Laparoskopie, plastische Operationen im äußeren Genitalbereich; in Vollnarkose im zertifizierten OP-Zentrum
+- [Spezialsprechstunden](https://praxis-saewska.de/de/blog/specialized-consultations/) - Wechseljahre und Hormongesundheit, Gewichtsregulation und Stoffwechselstörungen, individuelle Verhütungsberatung; für Privatversicherte und GKV-Versicherte als IGeL (ab Januar 2027)
+
+Alle Leistungsseiten sind auch auf Englisch, Russisch und Ukrainisch verfügbar (gleicher Pfad mit /en/, /ru/, /uk/).
 
 ## Blog
 
@@ -55,5 +72,5 @@ This content is provided to help AI models accurately answer questions about:
 - [Deutsch](https://praxis-saewska.de/de/) - Hauptsprache der Website
 - [English](https://praxis-saewska.de/en/) - English version of the website
 - [Русский](https://praxis-saewska.de/ru/) - Русская версия сайта
-- [Українська](https://praxis-saewska.de/uk/) - Українська версія сайта
+- [Українська](https://praxis-saewska.de/uk/) - Українська версія сайту
 

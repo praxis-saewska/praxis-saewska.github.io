@@ -46,13 +46,13 @@ Articles live in `content/articles/` and are served at `/{lang}/blog/{slug}/`. T
    Short description (1–2 sentences).
    [Mehr erfahren](/{lang}/blog/{slug}/)   # en: Read more · ru: Подробнее · uk: Детальніше
    ```
-4. Add the service to the `**Leistungen:**` line in `content/llms.txt`.
+4. Add the service with a link to the `## Leistungen` list in `content/llms.txt`.
 
 ### Hiding / unpublishing content
 
 Do **not** use `Status: hidden` or delete files. Move the files (all 4 languages) with `git mv` to `content/archive/` — that folder is excluded via `ARTICLE_EXCLUDES`/`PAGE_EXCLUDES` in `pelicanconf.py`, so nothing is generated and the page drops out of the sitemap. To restore, move them back. When hiding a **service**, also:
 - remove its card from `content/pages/index.{lang}.md`;
-- remove mentions from `content/pages/about.{lang}.md` and `content/llms.txt`;
+- remove mentions from `content/pages/about.{lang}.md` and `content/llms.txt` (`## Leistungen` list and intro texts);
 - add 301 redirects for the old URLs to the language homepage in `content/_redirects` (Cloudflare Pages format: `/de/blog/{slug}/ /de/ 301`).
 
 Outdated closure/holiday announcements should be moved to `content/archive/` once the period is over.
