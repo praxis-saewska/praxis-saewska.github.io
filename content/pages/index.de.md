@@ -6,6 +6,16 @@ Hero_Subtitle: Ihre Gesundheit liegt uns am Herzen. Wir bieten umfassende gynäk
 
 ## Unsere Leistungen
 
+### [Ambulante Operationen](/de/blog/outpatient-surgery/)
+
+Minimalinvasive Eingriffe ohne Krankenhausaufenthalt: Hysteroskopie, Laparoskopie und plastische Operationen im äußeren Genitalbereich. Alle Eingriffe erfolgen in Vollnarkose in einem zertifizierten OP-Zentrum – nach Hause geht es noch am selben Tag.
+[Mehr erfahren](/de/blog/outpatient-surgery/)
+
+### [Spezialsprechstunden](/de/blog/specialized-consultations/)
+
+Zeit für Ihr persönliches Anliegen in eigenen Sprechstunden: Wechseljahre und Hormongesundheit, Gewichtsregulation und Stoffwechselstörungen sowie individuelle Verhütungsberatung. Für Privatversicherte sowie für gesetzlich Versicherte als Selbstzahlerleistung (IGeL).
+[Mehr erfahren](/de/blog/specialized-consultations/)
+
 ### [Urogynäkologie](/de/blog/urogynecology/)
 
 Ein starker Beckenboden für mehr Lebensqualität: Wir behandeln Blasen- und Beckenbodenschwächen, Inkontinenz oder Senkungsbeschwerden (Prolaps) individuell und ganzheitlich. Zur Verfügung stehen medikamentöse Therapien, Biofeedback, Botulinumtoxin-Behandlungen, minimalinvasive Operationen (z. B. Bändereinlagen) und vaginale plastische Eingriffe.
@@ -45,13 +55,3 @@ Wir beraten zu allen wichtigen Schutzimpfungen – ob HPV, Grippe, Schwangerscha
 
 Wir bieten moderne Diagnostik, Beratung und Behandlung bei HPV-Infektionen sowie umfassende Prävention zum Schutz vor Gebärmutterhalskrebs.
 [Mehr erfahren](/de/blog/hpv-diagnostics-prevention/)
-
-### [Ambulante Operationen](/de/blog/outpatient-surgery/)
-
-Minimalinvasive Eingriffe ohne Krankenhausaufenthalt: Hysteroskopie, Laparoskopie und plastische Operationen im äußeren Genitalbereich. Alle Eingriffe erfolgen in Vollnarkose in einem zertifizierten OP-Zentrum – nach Hause geht es noch am selben Tag.
-[Mehr erfahren](/de/blog/outpatient-surgery/)
-
-### [Spezialsprechstunden](/de/blog/specialized-consultations/)
-
-Zeit für Ihr persönliches Anliegen in eigenen Sprechstunden: Wechseljahre und Hormongesundheit, Gewichtsregulation und Stoffwechselstörungen sowie individuelle Verhütungsberatung. Für Privatversicherte sowie für gesetzlich Versicherte als Selbstzahlerleistung (IGeL).
-[Mehr erfahren](/de/blog/specialized-consultations/)
