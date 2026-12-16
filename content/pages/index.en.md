@@ -55,3 +55,8 @@ We offer modern diagnostics, counseling, and treatment for HPV infections as wel
 
 Minimally invasive procedures without a hospital stay: hysteroscopy, laparoscopy, and plastic surgery of the external genitalia. All operations are performed under general anesthesia in a certified surgical center – you return home the same day.
 [Read more](/en/blog/outpatient-surgery/)
+
+### [Specialized Consultations](/en/blog/specialized-consultations/)
+
+Time for your individual concern in dedicated consultations (Sprechstunden): menopausal transition and hormonal health, weight management and metabolic disorders, and individual contraceptive counseling. For privately insured patients and for statutory patients (GKV) as a self-pay service (IGeL).
+[Read more](/en/blog/specialized-consultations/)

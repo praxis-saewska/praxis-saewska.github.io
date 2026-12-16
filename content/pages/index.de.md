@@ -55,3 +55,8 @@ Wir bieten moderne Diagnostik, Beratung und Behandlung bei HPV-Infektionen sowie
 
 Minimalinvasive Eingriffe ohne Krankenhausaufenthalt: Hysteroskopie, Laparoskopie und plastische Operationen im äußeren Genitalbereich. Alle Eingriffe erfolgen in Vollnarkose in einem zertifizierten OP-Zentrum – nach Hause geht es noch am selben Tag.
 [Mehr erfahren](/de/blog/outpatient-surgery/)
+
+### [Spezialsprechstunden](/de/blog/specialized-consultations/)
+
+Zeit für Ihr persönliches Anliegen in eigenen Sprechstunden: Wechseljahre und Hormongesundheit, Gewichtsregulation und Stoffwechselstörungen sowie individuelle Verhütungsberatung. Für Privatversicherte sowie für gesetzlich Versicherte als Selbstzahlerleistung (IGeL).
+[Mehr erfahren](/de/blog/specialized-consultations/)
