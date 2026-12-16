@@ -6,11 +6,6 @@ Hero_Subtitle: Your health is important to us. We offer comprehensive gynecologi
 
 ## Our Services
 
-### [Pediatric and Adolescent Gynecology](/en/blog/pediatric-adolescent-gynecology/)
-
-A gentle introduction to women's health: We advise young girls and adolescents on all questions about the body, cycle, contraception, and first gynecological topics – in a trusting and respectful atmosphere.
-[Read more](/en/blog/pediatric-adolescent-gynecology/)
-
 ### [Urogynecology](/en/blog/urogynecology/)
 
 A strong pelvic floor for better quality of life: We treat bladder and pelvic floor weaknesses, incontinence, or prolapse individually and holistically. Available treatments include medication, biofeedback, Botox treatments, minimally invasive surgeries (e.g., tape insertion), and vaginal plastic procedures.

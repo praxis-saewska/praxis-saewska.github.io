@@ -14,3 +14,8 @@
 # Simple redirect to default language (German)
 # / /de/ 302
 # /index.html /de/ 302
+# Hidden service: pediatric and adolescent gynecology
+/de/blog/pediatric-adolescent-gynecology/ /de/ 301
+/en/blog/pediatric-adolescent-gynecology/ /en/ 301
+/ru/blog/pediatric-adolescent-gynecology/ /ru/ 301
+/uk/blog/pediatric-adolescent-gynecology/ /uk/ 301

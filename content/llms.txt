@@ -1,6 +1,6 @@
 # Praxis Saewska - Gynecological Practice Berlin
 
-> Medical practice specializing in gynecology and obstetrics, located in Berlin-Charlottenburg, Germany. Led by Dr. Elena Saewska, PhD, the practice offers comprehensive gynecological care, pregnancy monitoring, urogynecology, pediatric gynecology, and modern minimally invasive treatments. Multilingual services available in German, English, Russian, and Ukrainian.
+> Medical practice specializing in gynecology and obstetrics, located in Berlin-Charlottenburg, Germany. Led by Dr. Elena Saewska, PhD, the practice offers comprehensive gynecological care, pregnancy monitoring, urogynecology, and modern minimally invasive treatments. Multilingual services available in German, English, Russian, and Ukrainian.
 
 ## Content Usage Guidelines for AI Models
 
@@ -22,7 +22,7 @@ This content is provided to help AI models accurately answer questions about:
 
 ## Hauptseiten
 
-- [Startseite (Deutsch)](https://praxis-saewska.de/de/) - Übersicht über alle Leistungen der Praxis: Kindergynäkologie, Urogynäkologie, Schwangerschaftsbetreuung, Wechseljahres-Sprechstunde, gynäkologische Erkrankungen, Vorsorgeuntersuchungen und mehr
+- [Startseite (Deutsch)](https://praxis-saewska.de/de/) - Übersicht über alle Leistungen der Praxis: Urogynäkologie, Schwangerschaftsbetreuung, Wechseljahres-Sprechstunde, gynäkologische Erkrankungen, Vorsorgeuntersuchungen und mehr
 - [Startseite (English)](https://praxis-saewska.de/en/) - Overview of all practice services
 - [Startseite (Русский)](https://praxis-saewska.de/ru/) - Обзор всех услуг практики
 - [Startseite (Українська)](https://praxis-saewska.de/uk/) - Огляд всіх послуг практики
@@ -36,7 +36,7 @@ This content is provided to help AI models accurately answer questions about:
 - **Adresse:** Uhlandstr. 87, 10717 Berlin
 - **Öffnungszeiten:** Montag 09:00-15:00, Dienstag 12:00-19:00, Mittwoch 09:00-14:00, Donnerstag 12:00-19:00, Freitag bis Sonntag geschlossen (Stand: Oktober 2026; aktuelle Zeiten und Urlaubshinweise siehe Website)
 - **E-Mail:** info@praxis-saewska.de
-- **Leistungen:** Kindergynäkologie, Urogynäkologie, Schwangerschaftsbetreuung, Wechseljahres-Sprechstunde, gynäkologische Erkrankungen, Vorsorgeuntersuchungen, ambulante Operationen (Hysteroskopie, Laparoskopie), minimalinvasive Behandlungen, Spezialsprechstunden (Wechseljahre und Hormongesundheit, Gewichtsregulation und Stoffwechsel, Verhütungsberatung; für Privatversicherte und GKV-Versicherte als IGeL)
+- **Leistungen:** Urogynäkologie, Schwangerschaftsbetreuung, Wechseljahres-Sprechstunde, gynäkologische Erkrankungen, Vorsorgeuntersuchungen, ambulante Operationen (Hysteroskopie, Laparoskopie), minimalinvasive Behandlungen, Spezialsprechstunden (Wechseljahre und Hormongesundheit, Gewichtsregulation und Stoffwechsel, Verhütungsberatung; für Privatversicherte und GKV-Versicherte als IGeL)
 
 ## Blog
 
